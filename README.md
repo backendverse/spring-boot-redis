@@ -10,7 +10,7 @@ In this tutorial, we explore **Spring Boot Caching with Redis** – using annota
 
 ## ▶ Watch the Tutorial
 
-📺 **[Spring Boot Caching with Redis 🚀 | Explained in Hindi](https://youtu.be/0OyzhSs4BcQ)**  
+📺 **[Spring Boot Caching with Redis 🚀 | Explained in Hindi](https://youtu.be/OMJzp4O9Ohg)**  
 
 ---
 
