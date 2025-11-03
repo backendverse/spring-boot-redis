@@ -24,9 +24,9 @@ public class UserController {
         return ResponseEntity.ok().body(userService.getAllUsers(userSearchRequest));
     }
 
-    @GetMapping("/{id}")
-    public ResponseEntity<User> getUserById(@PathVariable String id) {
-        return ResponseEntity.ok().body(userService.getUserById(id));
+    @GetMapping("/{id}/{cityId}")
+    public ResponseEntity<User> getUserById(@PathVariable String id, @PathVariable String cityId) {
+        return ResponseEntity.ok().body(userService.getById(id, cityId));
     }
 
     @PatchMapping("/{id}")

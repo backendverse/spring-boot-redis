@@ -1,6 +1,6 @@
 services:
   redis:
-    image: redis:7.2
+    image: redis:8.2.2
     container_name: redis
     restart: unless-stopped
     ports:
@@ -14,8 +14,6 @@ services:
     ports:
       - "5540:5540"
     restart: always
-    volumes:
-      - ./volumes/redis-insight:/data
 
   postgres:
     container_name: docker-spring-postgres
@@ -23,7 +21,7 @@ services:
     environment:
       - POSTGRES_USER=postgres
       - POSTGRES_PASSWORD=postgres@123
-      - POSTGRES_DB=user_management
+      - POSTGRES_DB=redis_concept
     ports:
       - "5432:5432"
     volumes:
