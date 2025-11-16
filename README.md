@@ -1,16 +1,16 @@
-# Spring Boot Caching with Redis 🚀 | @Cacheable, @CachePut, @CacheEvict & TTL 🌿
+# Redis LIST Explained | Commands + Spring Boot Integration 🚀 🚀 | @Cacheable, @CachePut, @CacheEvict & TTL 🌿
 
 Welcome to **[Backend Verse](https://www.youtube.com/@BackendVerse)**! 🎥  
-In this tutorial, we explore **Spring Boot Caching with Redis** – using annotations like `@Cacheable`, `@CachePut`, `@CacheEvict`, and TTL (Time To Live). 🚀  
+In this tutorial, we explore **Redis LIST Explained | Commands + Spring Boot Integration 🚀**  
 
 👉 Watch the full tutorial series here:  
-[Spring Boot Tutorial Series in Hindi 🌿](https://www.youtube.com/playlist?list=PLdUn31k8Q721HBdMQzyl403o-bUtd31Wb)
+[Spring Boot Tutorial Series in Hindi 🌿](https://www.youtube.com/playlist?list=PLdUn31k8Q721tgtkv1sfPJrvmi6-t3ijp)
 
 ---
 
 ## ▶ Watch the Tutorial
 
-📺 **[Spring Boot Caching with Redis 🚀 | Explained in Hindi](https://youtu.be/OMJzp4O9Ohg)**  
+📺 **[Redis LIST Explained | Commands + Spring Boot Integration 🚀](https://youtu.be/6PtLABShTH0)**  
 
 ---
 
