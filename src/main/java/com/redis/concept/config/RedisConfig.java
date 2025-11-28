@@ -14,7 +14,7 @@ public class RedisConfig {
     @Bean
     public RedisCacheManager cacheManager(RedisConnectionFactory redisConnectionFactory) {
         RedisCacheConfiguration cacheConfig = RedisCacheConfiguration.defaultCacheConfig()
-                .entryTtl(Duration.ofMinutes(1))
+//                .entryTtl(Duration.ofMinutes(1))
                 .disableCachingNullValues();
 
         return RedisCacheManager.builder(redisConnectionFactory)

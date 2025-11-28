@@ -13,7 +13,7 @@ import java.util.Objects;
 
 import static java.util.Collections.emptyList;
 
-@Service
+//@Service
 @RequiredArgsConstructor
 public class RedisListService {
 
