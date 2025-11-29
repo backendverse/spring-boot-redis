@@ -1,7 +1,7 @@
-# Redis LIST Explained | Commands + Spring Boot Integration 🚀 🚀 | @Cacheable, @CachePut, @CacheEvict & TTL 🌿
+# Redis SET Explained | Commands + Spring Boot Integration 🚀
 
 Welcome to **[Backend Verse](https://www.youtube.com/@BackendVerse)**! 🎥  
-In this tutorial, we explore **Redis LIST Explained | Commands + Spring Boot Integration 🚀**  
+In this tutorial, we explore **Redis SEG Explained | Commands + Spring Boot Integration 🚀**  
 
 👉 Watch the full tutorial series here:  
 [Spring Boot Tutorial Series in Hindi 🌿](https://www.youtube.com/playlist?list=PLdUn31k8Q721tgtkv1sfPJrvmi6-t3ijp)
@@ -10,25 +10,25 @@ In this tutorial, we explore **Redis LIST Explained | Commands + Spring Boot Int
 
 ## ▶ Watch the Tutorial
 
-📺 **[Redis LIST Explained | Commands + Spring Boot Integration 🚀](https://youtu.be/6PtLABShTH0)**  
+📺 **[Redis SET Explained | Commands + Spring Boot Integration 🚀](https://youtu.be/d9haiKBcMS4)**  
 
 ---
 
-## 📝 What You’ll Learn
-📌 What is caching & why it’s important  
-⚡ How to integrate Redis with Spring Boot  
-🔑 How `@Cacheable`, `@CachePut`, and `@CacheEvict` work  
-🏷️ How to configure TTL (Time To Live)  
-💡 Real-world REST API caching examples  
+## 📝 What You’ll Learn   
+📌 Redis SET basics & internal behavior   
+⚡ Write, Read, Delete & Membership check operations   
+🔑 Advanced SET commands (Random ops, unions, intersections, differences)   
+🏷️ Real CLI demonstrations for every operation   
+💡 Full Spring Boot integration for production usage     
 
 ---
 
-## 🎯 Why Watch This Video?
-With caching in Spring Boot, you can:  
-✔️ Improve performance & reduce DB load  
-✔️ Build scalable & optimized apps  
-✔️ Use Redis effectively with Spring Boot  
-✔️ Apply clean caching strategies in production  
+## 🎯 Why Watch This Video?   
+With caching in Spring Boot, you can:     
+✔️ Clear understanding of Redis SET with real examples   
+✔️ Learn advanced operations useful for backend systems   
+✔️ Build practical Redis + Spring Boot skills   
+✔️ Perfect for Java backend developers, Redis learners, and interview prep   
 
 ---
 
