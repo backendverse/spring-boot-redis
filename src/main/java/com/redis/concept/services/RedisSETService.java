@@ -11,7 +11,7 @@ import java.util.Set;
 
 import static java.util.Collections.emptyList;
 
-@Service
+//@Service
 @RequiredArgsConstructor
 public class RedisSETService {
 
