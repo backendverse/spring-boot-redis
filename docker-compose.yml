@@ -14,15 +14,3 @@ services:
     ports:
       - "5540:5540"
     restart: always
-
-  postgres:
-    container_name: docker-spring-postgres
-    image: postgres
-    environment:
-      - POSTGRES_USER=postgres
-      - POSTGRES_PASSWORD=postgres@123
-      - POSTGRES_DB=redis_concept
-    ports:
-      - "5432:5432"
-    volumes:
-      - './volumes/postgres_data:/var/lib/postgresql/data'
